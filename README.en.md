@@ -204,3 +204,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：視覺設計 Agent Skill · 海報 · 簡報 · 公眾號排版（點開展開）</summary>
+
+**繁中**：視覺設計技能、設計 Agent Skill、海報、信息圖、簡報、PPT 設計、Logo 設計、圖表設計、公眾號排版、配色方案、視覺規範、品牌指引
+
+**English**: visual design agent skill · poster design · infographic design · slide deck · ppt design · logo design · charts · wechat article layout · brand guidelines
+
+</details>

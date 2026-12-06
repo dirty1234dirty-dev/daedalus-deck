@@ -196,3 +196,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Daedalus Deck is a standalone Agent Skill for visual design decisions and production: routing content to posters, infographics, decks, covers, logos, charts, or WeChat article layouts; proposing three genuinely distinct directions; defining grids, type scales, spacing, and semantic color; and checking readability, contrast, colorblind safety, and brand consistency. It ships inline-style WeChat components with paste testing and fallbacks. It works without other projects or paid services and degrades to direction cards, specs, and checklists. Licensed MIT.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：視覺設計 Agent Skill · 海報 · 簡報 · 公眾號排版（點開展開）</summary>
+
+**繁中**：視覺設計技能、設計 Agent Skill、海報、信息圖、簡報、PPT 設計、Logo 設計、圖表設計、公眾號排版、配色方案、視覺規範、品牌指引
+
+**English**: visual design agent skill · poster design · infographic design · slide deck · ppt design · logo design · charts · wechat article layout · brand guidelines
+
+</details>
