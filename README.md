@@ -1,15 +1,77 @@
-<p align="center">
+<div align="center">
   <img src="assets/banner.jpg" alt="Daedalus Deck — Mousai Atelier 06" width="100%">
-</p>
+</div>
+
+<h1 align="center">Daedalus Deck · Visual Design Bench</h1>
+
+<p align="center"><b>Route content to the right visual artifact, then produce it with specs that survive handoff.</b></p>
 
 <p align="center">
   <a href="https://github.com/dirty1234dirty-dev/daedalus-deck"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-daedalus--deck-0D1117?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-34D399?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-blue?style=flat-square">
 </p>
 
-<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
+
+<p align="center">Part of <b>Mousai Atelier</b> — ten standalone Agent Skills. Built by <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck">OLITHM</a>.</p>
+
+---
+
+## OlithmRouter · Unified LLM API Gateway
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
+      <img src="assets/router-banner-light.png" alt="OlithmRouter — unified LLM API gateway: one key for GPT, Claude, and Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+Every skill in this series is built and maintained by OLITHM, and agents need a dependable model endpoint to run on. [**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line of Base URL. Stable groups hold a 99%+ availability rate, failover happens only when an upstream really errors, models are never silently downgraded, and usage is metered and itemised.
+
+<p>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="Model catalog" src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=flat-square"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="API docs" src="https://img.shields.io/badge/API%20docs-quick%20start-0A84FF?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="One-click Windows client" src="https://img.shields.io/badge/Windows%20client-one--click%20setup-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
+</p>
+
+---
+
+## What it is
+
+Daedalus Deck is a standalone Agent Skill for visual design decisions and production. It decides whether the content should become a poster, infographic, deck, cover, chart, logo, or article layout, then builds it with explicit structure and checks.
+
+- Route the content to a carrier and format before styling anything.
+- Propose three genuinely different directions with different claims, structures, typography, and color strategies — not one layout in three colors.
+- Define grids, type scales, spacing, and semantic color tokens that another person can implement.
+- Produce HTML, SVG, PNG, PPTX, or inline-styled WeChat HTML, with a real paste test for the WeChat case.
+- Check readability, contrast, colorblind safety, brand consistency, and platform limits.
+
+## Who it is for
+
+**Good fit:** Content creators, product and marketing people, independent developers, and anyone who needs a visual proposal quickly and a spec that can be handed off.
+
+**Not a fit:** Academic figures and journal rules, animation and video editing, front-end feature development, trademark registration or legal review, or impersonating a real brand.
+
+## What you get
+
+- A one-sentence message, carrier, and size.
+- Three direction cards that remain different without color.
+- A chosen direction with a reason and an explicit trade-off.
+- A layout with alignment lines, type hierarchy, spacing, and color tokens.
+- A readability/brand check record and a target-carrier test.
+
+## Install in 30 seconds
+
+Each project is one self-contained folder. Copy it into your agent's skills directory and keep the folder name as the skill name.
+
+```bash
+git clone https://github.com/dirty1234dirty-dev/daedalus-deck.git
 
 <!-- community-badges:start -->
 <p align="center">
@@ -20,57 +82,6 @@
 </p>
 <!-- community-badges:end -->
 
-# Daedalus Deck · 視覺設計台
-
-> Mousai Atelier（繆思工坊）系列第 06 個專案 · 由 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) 製作。
-
-
-海報、信息圖、簡報、Logo、圖表、公眾號排版。先路由，再定方向，最後才動手。
-
-## OlithmRouter · 統一 LLM API 中轉站
-
-<div align="center">
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
-      <img src="assets/router-banner-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
-    </picture>
-  </a>
-</div>
-
-本系列技能由 OLITHM 製作與維護；Agent 要穩定跑起來，還需要一個可靠的模型入口。[**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) 是 OLITHM 自營的 **統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型。Codex、Claude Code、Gemini CLI、OpenCode 只改一行 Base URL 即可使用；穩定分組可用率 99%+，上游真出錯才自動切換，模型絕不降級，按量計費、逐條可查。
-
-<p>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="官網" src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="模型廣場" src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=flat-square"></a>
-  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="API 文檔" src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E5%BF%AB%E9%80%9F%E9%96%8B%E5%A7%8B-0A84FF?style=flat-square"></a>
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="Windows 客戶端" src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
-</p>
-
----
-
-## 這是什麼
-
-Daedalus Deck 是一個獨立的 Agent Skill，處理視覺成品的決策與製作：
-
-- **先路由**：判斷內容該做成海報、信息圖、簡報、封面、圖表還是文章排版，並選比例與格式。
-- **三個方向**：每個方向有不同的主張、結構、字體與色彩策略，不是同一版換色。
-- **可實作**：網格、字級階梯、間距與色彩 token 都寫清楚，成品能交給人接手。
-- **能粘貼**：公眾號排版只用內聯樣式，交付前在編輯器實際粘貼測試。
-- **有檢查**：可讀性、對比、色盲、品牌與平台限制各有記錄。
-
-適合：內容創作者、產品與行銷人員、獨立開發者、需要快速產出視覺提案的人。
-
-不適合：論文配圖與期刊規範、動畫與影片剪輯、前端功能開發、商標註冊與法律審查、冒用真實品牌識別的工作。
-
-## 30 秒安裝
-
-把整個資料夾放進 Agent 的 skills 目錄，並改名為技能名 `daedalus-deck`。
-
-```bash
-# 取得專案
-git clone https://github.com/dirty1234dirty-dev/daedalus-deck.git
-
 # Claude Code
 mkdir -p "$HOME/.claude/skills"
 cp -R daedalus-deck ~/.claude/skills/daedalus-deck
@@ -79,154 +90,152 @@ cp -R daedalus-deck ~/.claude/skills/daedalus-deck
 mkdir -p ~/.codex/skills
 cp -R daedalus-deck ~/.codex/skills/daedalus-deck
 
-# OpenCode（專案內）
+# OpenCode (project-local)
 mkdir -p .opencode/skills
 cp -R daedalus-deck .opencode/skills/daedalus-deck
 ```
 
-其他支援 Agent Skills 的客戶端（Cursor、Gemini CLI、Qoder、Hermes 等），把資料夾放進它的 skills 目錄即可，路徑以官方文件為準。安裝後開新會話，直接說需求，Agent 會依 `description` 自動載入。
+For other clients that support Agent Skills, copy the same folder into that client's skills directory; use the client's official documentation for the exact path. Open a new session after installing.
 
-不需要 npm、npx 或任何套件管理器；這個技能沒有執行期依賴。
+## Quick start
 
-## 快速開始
+Ask naturally. These prompts are intended to route here:
 
-```text
-幫這篇文章做公眾號排版，要能直接粘貼到編輯器
-設計一張產品發布海報，給我配色方案
-把這組數據做成 HTML 圖表
-```
+- Lay out this article for WeChat and make it paste-ready in the editor.
+- Design a product-launch poster and give me a color system.
+- Turn this dataset into an HTML chart.
 
-第一句會先正規化文章、確認章節，再裝配內聯組件；第二句會先問投放尺寸，再給三個方向；第三句會先確認比較目的與數據來源，再選圖型。
+The first normalizes the article and assembles inline components. The second asks for placement size before offering three directions. The third confirms the comparison purpose and data source before choosing a chart type.
 
-## 演示
+## Demo
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Daedalus Deck 15 秒自動播放演示" width="100%"></a>
+  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Daedalus Deck · Visual Design Bench 15-second autoplay demo" width="100%"></a>
 </p>
 
-960×540、20 fps 的 WebP 會自動循環播放；[點擊開啟有聲 MP4](assets/demo.mp4)（1280×720，附原創環境音）。
+<sub>The 960×540, 20 fps WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
-畫面為以生成式工具製作的原創示意，用來說明工作流與交付型態；影片由主視覺的慢速運鏡、功能字幕與進度條構成，不是實際軟體介面，也不含第三方商標圖像或素材。
+## How auto-trigger works
 
-## 自動觸發怎麼運作
+The agent reads only `name` and `description` from `SKILL.md` to decide whether to load this skill. The description packs four things into one line: the capability, English intent phrases, bilingual trigger words, and boundaries. That is why you can describe the task instead of calling a command.
 
-Agent 啟動時只讀 `name` 與 `description`。Daedalus Deck 的描述包含：
+The skill is selected when your request matches that intent. If it does not trigger, name it once explicitly, for example: “Use the Daedalus Deck skill to ...”. Then confirm that the installed folder is named `daedalus-deck`.
 
-1. 能力：版面、海報、封面、信息圖、圖表、簡報、Logo、品牌規範、公眾號排版。
-2. 英文意圖：layout, poster, cover, infographic, chart, slide deck, logo, brand guideline, WeChat styling。
-3. 觸發詞：排版、海報、封面設計、信息圖、圖表設計、簡報、PPT 設計、Logo、公眾號排版、配色方案、HTML 圖表、視覺設計、視覺規範、品牌。
+## Workflow
 
-要縮小範圍，改 `SKILL.md` 的 description，不必動工作流。要避免誤觸發，把「論文配圖」「動畫」這類詞從描述移除。只想要手動控制時，明確說「使用 daedalus-deck」。
-
-## 工作流
-
-| 階段 | 產出 | 完成條件 |
+| Stage | Output | Done when |
 |---|---|---|
-| 1 診斷內容與受眾 | 一句主要訊息、載體、尺寸 | 兩者都能指導版面 |
-| 2 提三個方向 | 三張方向卡 | 去掉顏色仍不同 |
-| 3 選定方向 | 選擇理由與犧牲 | 不混用三個方向 |
-| 4 結構與網格 | 層級、欄數、字級、間距 | 每個元素都有對齊線 |
-| 5 產出成品 | HTML／SVG／PNG／PPTX／微信 HTML | 目標載體能開啟 |
-| 6 可讀性與品牌檢查 | 檢查記錄 | 三項檢查都有證據 |
-| 7 匯出與粘貼測試 | 成品、預覽、檢查 | 粘貼後樣式保留 |
+| 1. Diagnose content and audience | Message, carrier, size | Both can guide layout |
+| 2. Propose three directions | Three direction cards | Still different without color |
+| 3. Choose | Reason and trade-off | Do not mix all three |
+| 4. Structure and grid | Hierarchy, columns, type, spacing | Every element has an alignment line |
+| 5. Produce | HTML / SVG / PNG / PPTX / WeChat HTML | Target carrier opens the file |
+| 6. Readability and brand check | Check record | Three checks have evidence |
+| 7. Export and paste test | Artifact, preview, check | Styles survive the paste |
 
-## 目錄結構
+## Quality gates
+
+- The three directions differ in structure and strategy, not just hue.
+- Every element sits on an alignment line.
+- WeChat output uses inline styles only and is tested in the real editor.
+- Contrast and colorblind checks are recorded, not assumed.
+
+## Common failure modes
+
+- Three “directions” that are the same poster in three colors.
+- A beautiful mockup that cannot be exported or pasted.
+- Text that is readable in the editor but breaks at the real placement size.
+- Brand colors applied without checking contrast.
+
+## Repository layout
 
 ```text
 daedalus-deck/
-├── SKILL.md                       # 自動觸發入口與七步工作流
-├── README.md                      # 你在讀的這一頁
+├── SKILL.md                       # Auto-trigger entry and seven-stage workflow
+├── README.md                     # This page (English)
+├── README.zh-TW.md               # Traditional Chinese guide
+├── README.zh-CN.md               # Simplified Chinese guide
 ├── LICENSE                        # MIT
 ├── assets/
-│   ├── banner.jpg              # 1600×500 系列 banner
-│   ├── demo.png                   # 1792×1024 主視覺
-│   ├── demo.mp4                   # 15 秒、720p 演示影片（有聲）
-│   └── demo.webp                   # 15 秒自動播放 WebP（20 fps）
+│   ├── banner.jpg                 # 1600×500 series banner
+│   ├── demo.png                   # 1792×1024 key visual
+│   ├── demo.mp4                   # 15-second, 720p demo (with audio)
+│   └── demo.webp                   # 15-second autoplay WebP (20 fps)
 ├── references/
-│   ├── visual-router.md           # 內容型態、比例、輸出格式、圖表路由
-│   ├── design-rules.md            # 三個方向、網格、字級、色彩、反 AI 感
-│   └── wechat-layout.md           # 正規化、內聯組件、粘貼測試與降級
+│   ├── visual-router.md           # Content type, ratio, output format, chart routing
+│   ├── design-rules.md            # Three directions, grids, type, color, anti-AI look
+│   └── wechat-layout.md           # Normalization, inline components, paste tests
 └── examples/
-    ├── prompts.md                 # 六條會路由到本技能的 prompt
-    └── theme-recipe.md            # 原創公眾號主題與組件配方
+    ├── prompts.md                 # Six prompts that route here
+    └── theme-recipe.md            # Original WeChat theme and component recipe
 ```
 
-## 獨立性
+## Independence
 
-Daedalus Deck 是 Mousai Atelier 系列的一員，但完全獨立：自帶 LICENSE、方法文件、範例與檢查清單，不引用其他專案的相對路徑，不安裝其他技能也能走完七步。版本、更新與發布都以本資料夾為單位；你可以只帶走這一個資料夾，`git init` 成自己的倉庫。
+This repository is one self-contained folder. It has no runtime dependencies and no paid service. When a rendering tool is unavailable it degrades to direction cards, specifications, and checklists.
 
-沒有影像工具時，技能會降級為方向卡、HTML／SVG 版式與檢查清單；沒有簡報工具時，會交付大綱、母片規格與逐頁內容，不假裝已產出 PPTX。
+## Customization
 
-## 客製化
+You can change:
 
-可以改：
+- Replace tokens and type scales in `references/design-rules.md` with your brand system.
+- Change component colors in `references/wechat-layout.md` to match an existing account.
+- Turn `examples/theme-recipe.md` into a reusable theme of your own.
 
-- `references/design-rules.md` 的 token 與字級階梯，換成你的品牌系統。
-- `references/wechat-layout.md` 的組件色值，對齊既有公眾號風格。
-- `examples/theme-recipe.md`，做成你自己的主題並保存重用。
+Keep these invariants:
 
-不要破壞：
+- Keep the `name`, single-line `description`, and `license: MIT` frontmatter.
+- Keep the rules that directions are not recolors and WeChat uses inline styles only.
+- Keep the real-size and target-carrier checks before delivery.
 
-- frontmatter 的 `name`、單行 `description` 與 `license: MIT`。
-- 「三個方向不是換色」與「公眾號只用內聯樣式」兩條硬規則。
-- 交付前在真實尺寸與目標載體檢查，不只看編輯器。
-- 不加入對其他技能或付費服務的硬依賴。
+## Mousai Atelier
 
-## 系列導覽
+Mousai Atelier is a set of ten independent, auto-triggering Agent Skills. Each folder installs and ships on its own; use only the ones you need.
 
-十個專案彼此獨立；你現在看的是第 06 個。只安裝這一個也能完整運作。
-
-| # | 專案 | 一句話 |
+| # | Skill | What it delivers |
 |---|---|---|
-| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | 把故事、口播、需求變成有鏡頭語言的動畫與影片提示詞 |
-| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 從遊戲企劃到 2D 可玩原型，管手感、關卡與數值 |
-| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | 學術檢索、精讀、寫作、潤色、審稿回覆的完整流水線 |
-| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | 論文配圖從分析、定風格、出圖到可編輯 PPT |
-| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | 選題、調研、寫稿、去 AI 味、一稿多平台 |
-| 06 | **Daedalus Deck**（本專案） | 海報、信息圖、簡報、Logo、公眾號排版的視覺決策 |
-| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | 角色設定、風格蒸餾、漫畫分頁與批量出圖質檢 |
-| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | 變更計畫、合併衝突、架構圖、HTML 原型與 PR 梳理 |
-| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush 的製作路線、檢查表與交接 |
-| 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | 打造、驗證、評測、維護你自己的 Agent Skill |
-
-## 由 OLITHM 製作
-
-<p align="center">
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img src="https://img.shields.io/badge/OLITHM-olithm.com-34D399?style=for-the-badge&logo=googlechrome&logoColor=white" alt="OLITHM 官方網站"></a>
-  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-更多專案-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="更多專案"></a>
-</p>
-
-Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) 的開源 Agent Skills 系列。若你需要 LLM API 中轉、下載工具、自動化或客製技能，歡迎從官網開始。
+| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | Shot tables, style locks, video prompts, edit QA |
+| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 2D playable slice, sprites, level pacing, balance |
+| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | Literature review, reading cards, drafts, review replies |
+| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | Figure contracts, journal-style figures, editable PPTX |
+| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | Topics, research, long-form drafts, de-AI editing |
+| 06 | [**Daedalus Deck** (this project)](https://github.com/dirty1234dirty-dev/daedalus-deck) | Posters, infographics, decks, logos, article layout |
+| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | Character sheets, style distillation, batch QC |
+| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | Change plans, merge triage, diagrams, PR summaries |
+| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush routes, checklists, handoff |
+| 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md, triggers, routing tests, evaluation, maintenance |
 
 <!-- community:start -->
-## 貢獻者與社群
+## Contributors and community
 
 <p align="center">
   <a href="https://github.com/dirty1234dirty-dev/daedalus-deck/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/daedalus-deck&max=100&columns=14" alt="Daedalus Deck · 視覺設計工坊 貢獻者" />
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/daedalus-deck&max=100&columns=14" alt="Daedalus Deck contributors" />
   </a>
 </p>
 
-[完整貢獻名單](https://github.com/dirty1234dirty-dev/daedalus-deck/graphs/contributors) · [系列貢獻牆](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+[Full contributor list](https://github.com/dirty1234dirty-dev/daedalus-deck/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
 
-這個技能由社群一起打磨：回報觸發錯誤、補充範例、修正文件，都會讓它更可靠。
+This skill is polished by its community: trigger bug reports, extra examples, and documentation fixes all make it more reliable.
 
-- [參與貢獻](CONTRIBUTING.md)：問題回報、文件修正、範例補充、PR
-- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業與友善
-- [安全性政策](SECURITY.md)：漏洞請私下回報，不要開公開 Issue
-- [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
-- [Discussions](https://github.com/dirty1234dirty-dev/daedalus-deck/discussions)：提問、分享用法、投票選下一批功能
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/daedalus-deck/discussions): ask questions, share usage, vote on the roadmap
 
-如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
-## 授權
+## License
 
-本專案以 MIT 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布，請保留本專案的授權聲明。
+MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; keep the copyright and permission notice.
 
-## English summary
+## Made by OLITHM
 
-Daedalus Deck is a standalone Agent Skill for visual design decisions and production: routing content to posters, infographics, decks, covers, logos, charts, or WeChat article layouts; proposing three genuinely distinct directions; defining grids, type scales, spacing, and semantic color; and checking readability, contrast, colorblind safety, and brand consistency. It ships inline-style WeChat components with paste testing and fallbacks. It works without other projects or paid services and degrades to direction cards, specs, and checklists. Licensed MIT.
+[OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
+
+If this skill saves you time, star the repository or share it with someone who needs it.
 
 ---
 
