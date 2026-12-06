@@ -3,7 +3,7 @@ name: daedalus-deck
 description: "把內容需求變成可交付的視覺成品：先判斷內容型態、版面比例與輸出格式，提出三個真正不同的設計方向，再產出海報、信息圖、簡報、Logo、圖表或可直接粘貼的公眾號排版。Use when the user asks for layout, poster, cover, infographic, chart, slide deck, logo, brand guideline, or WeChat article styling. 觸發詞：排版、海報、封面設計、信息圖、圖表設計、簡報、PPT 設計、Logo、公眾號排版、配色方案、HTML 圖表、視覺設計、視覺規範、品牌。"
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   language: "zh-TW"
   tags: [visual-design, layout, poster, infographic, wechat]
 ---
