@@ -6,7 +6,7 @@
   <a href="https://github.com/dirty1234dirty-dev/daedalus-deck"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-daedalus--deck-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=daedalus-deck"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-34D399?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
@@ -138,7 +138,7 @@ daedalus-deck/
 ├── README.md                     # English guide
 ├── README.zh-TW.md               # 你在讀的這一頁
 ├── README.zh-CN.md               # 简体中文版
-├── LICENSE                        # MIT
+├── LICENSE                        # AGPL-3.0
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
 │   ├── demo.png                   # 1792×1024 主視覺
@@ -169,7 +169,7 @@ Daedalus Deck 是 Mousai Atelier 系列的一員，但完全獨立：自帶 LICE
 
 不要破壞：
 
-- frontmatter 的 `name`、單行 `description` 與 `license: MIT`。
+- frontmatter 的 `name`、單行 `description` 與 `license: AGPL-3.0`。
 - 「三個方向不是換色」與「公眾號只用內聯樣式」兩條硬規則。
 - 交付前在真實尺寸與目標載體檢查，不只看編輯器。
 - 不加入對其他技能或付費服務的硬依賴。
@@ -224,11 +224,11 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 
 ## 授權
 
-本專案以 MIT 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布，請保留本專案的授權聲明。
+本專案以 GNU AGPL-3.0 授權發布。所有文字、示例與程式均為原創；專案內不含其他專案的程式碼，也不標註來源。可自由使用、修改與再發布；若將修改版作為網路服務提供，必須依 AGPL 提供對應原始碼。
 
 ## English summary
 
-Daedalus Deck is a standalone Agent Skill for visual design decisions and production: routing content to posters, infographics, decks, covers, logos, charts, or WeChat article layouts; proposing three genuinely distinct directions; defining grids, type scales, spacing, and semantic color; and checking readability, contrast, colorblind safety, and brand consistency. It ships inline-style WeChat components with paste testing and fallbacks. It works without other projects or paid services and degrades to direction cards, specs, and checklists. Licensed MIT.
+Daedalus Deck is a standalone Agent Skill for visual design decisions and production: routing content to posters, infographics, decks, covers, logos, charts, or WeChat article layouts; proposing three genuinely distinct directions; defining grids, type scales, spacing, and semantic color; and checking readability, contrast, colorblind safety, and brand consistency. It ships inline-style WeChat components with paste testing and fallbacks. It works without other projects or paid services and degrades to direction cards, specs, and checklists. Licensed AGPL-3.0.
 
 ---
 
